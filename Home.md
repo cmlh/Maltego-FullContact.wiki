@@ -14,6 +14,8 @@ All @FullContact APIv2 endpoints are supported that integrate with [Maltego] ent
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)
+
 #### Person
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
 1. From "_Hash_" `maltego.Hash` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
@@ -25,15 +27,21 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Person_" `maltego.Person` To [`Name Parser`](https://www.fullcontact.com/developer/docs/name/#name-parser)
 1. From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)
 
-* From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
-* From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)
-* From "_E-mail Address_" `maltego.EmailAddress` To [`Name`](https://www.fullcontact.com/developer/docs/name/)
+#### Company
+1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
+1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
+1. From "_Phrase_" `maltego.Phrase` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
 
 #### Location
 1. From "_Location_" `maltego.Location` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)
 1. From "_Location_" `maltego.Location` To [`Location Enrichment`](https://www.fullcontact.com/developer/docs/location/#location-enrichment)
 
-* From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
+#### Account Statistics
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
+1. From "_Location_" `maltego.Location` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/) 
+1. From "_Domain_" `maltego.Domain` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
+1. From "_Person_" `maltego.Person` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
+1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
 
 #### Maltego Transform Setting
-A "Free" @FullContact API Key is available from their [Developer Portal](https://portal.fullcontact.com/signup)
+A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Portal](https://portal.fullcontact.com/signup)
