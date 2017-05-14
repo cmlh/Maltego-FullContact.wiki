@@ -28,9 +28,9 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)
 
 #### Company
-1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
-1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
-1. From "_Phrase_" `maltego.Phrase` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/)
+1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/#lookup-by-domain)
+1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
+1. From "_Phrase_" `maltego.Phrase` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
 
 #### Location
 1. From "_Location_" `maltego.Location` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)
