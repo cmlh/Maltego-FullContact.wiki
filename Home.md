@@ -49,3 +49,9 @@ _"Normalized Location: [String]"_
 
 #### Maltego Transform Setting
 A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Portal](https://portal.fullcontact.com/signup)
+
+## Recommended Workflow
+The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact/wiki/Maltego-Integration#maltego-machines) follow this approach.
+### Location API v2
+1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Location Normalizer` Maltego Transform.
+1. Select "_Location_" `maltego.Location` Maltego Entities and execute the `Location Enrichment` Maltego Transform.
