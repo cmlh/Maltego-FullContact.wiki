@@ -41,5 +41,11 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Person_" `maltego.Person` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
 1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
 
+### Maltego User Interface (UI) Messages
+
+#### "Location" Maltego Transform
+
+_"Normalized Location: [String]"_
+
 #### Maltego Transform Setting
 A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Portal](https://portal.fullcontact.com/signup)
