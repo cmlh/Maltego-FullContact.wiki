@@ -21,7 +21,7 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Hash_" `maltego.Hash` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
 
 #### Name
-1. From "_Person_" `maltego.Person` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)
+1. From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)
 1. From "_Alias_" `maltego.Alias` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)
 1. From "_Person_" `maltego.Person` To [`Name Parser`](https://www.fullcontact.com/developer/docs/name/#name-parser)
@@ -52,6 +52,8 @@ A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullco
 
 ## Recommended Workflow
 The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact/wiki/Maltego-Integration#maltego-machines) follow this approach.
-### Location API v2
+### @FullContact Location API v2
 1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Location Normalizer` Maltego Transform.
 1. Select "_Location_" `maltego.Location` Maltego Entities and execute the `Location Enrichment` Maltego Transform.
+### @FullContact Name API v2
+1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Name Normalizer` Maltego Transform.
