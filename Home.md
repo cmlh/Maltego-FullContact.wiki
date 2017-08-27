@@ -57,3 +57,6 @@ The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact
 1. Select "_Location_" `maltego.Location` Maltego Entities and execute the `Location Enrichment` Maltego Transform.
 ### @FullContact Name API v2
 1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Name Normalizer` Maltego Transform.
+1. Select "_Person_" `maltego.Person` Maltego Entities and execute the `Name Stats` Maltego Transform.
+1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Name Deducer` Maltego Transform.
+
