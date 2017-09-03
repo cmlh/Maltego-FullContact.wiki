@@ -10,6 +10,12 @@ All @FullContact APIv2 endpoints are supported that integrate with [Maltego] ent
 1. [Account Stats](https://www.fullcontact.com/developer/docs/account-stats/)
 
 # Maltego
+## Installation
+### Maltego Configuration File
+The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-FullContact.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz)
+
+You do not need to import the [Maltego Configuration File](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz) if you have already installed the [`CaseFile Entities`](https://paterva.com/web7/about/hub.php#community)
+
 ## Maltego Configuration
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
