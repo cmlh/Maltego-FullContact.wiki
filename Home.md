@@ -17,6 +17,8 @@ The Maltego Configuration File is available on GitHub as [`Maltego-Configuration
 You do not need to import the [Maltego Configuration File](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz) if you have already installed the [`CaseFile Entities`](https://paterva.com/web7/about/hub.php#community)
 
 ## Maltego Configuration
+### Maltego Custom Entity
+The "_Location Expanded_" `fullcontact.Location` entity is added to support the Continent, State, [State] Code and County not available in the `maltego.Location` entity which it is inherited from.
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
