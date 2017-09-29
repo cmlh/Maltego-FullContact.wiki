@@ -17,8 +17,16 @@ The Maltego Configuration File is available on GitHub as [`Maltego-Configuration
 You do not need to import the [Maltego Configuration File](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz) if you have already installed the [`CaseFile Entities`](https://paterva.com/web7/about/hub.php#community)
 
 ## Maltego Configuration
-### Maltego Custom Entity
+### Maltego Entities
+#### [CaseFile Entities](https://paterva.com/web7/about/hub.php#community)
+The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/web7/about/hub.php#community) are supported:
+ - `maltego.company` for [Lookup by Company Name](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
+- `maltego.Male` for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
+- `maltego.Female`for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
+#### Custom Entities
 The "_Location Expanded_" `fullcontact.Location` entity is added to support the Continent, State, [State] Code and County not available in the `maltego.Location` entity which it is inherited from.
+
+The "_Link Analysis_" `cmlh.linkAnalysis` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
