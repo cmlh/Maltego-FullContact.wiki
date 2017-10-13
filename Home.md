@@ -61,6 +61,7 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Person_" `maltego.Person` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
 1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
 
+#### Disclaimer
 @FullContact APIv2 endpoints are subject to the [FullContact Services Agreement](https://www.fullcontact.com/services-agreement/)
 
 ### Maltego Machines
