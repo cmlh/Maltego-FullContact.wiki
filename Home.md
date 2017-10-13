@@ -35,6 +35,8 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 #### Person
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
 1. From "_Hash_" `maltego.Hash` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
+1. From "_Telephone_" to [`Person`](https://www.fullcontact.com/developer/docs/person/#lookup-by-phone)
+- [x] From "_Twitter_" to ['Person'](https://www.fullcontact.com/developer/docs/person/#lookup-by-twitter)
 
 #### Name
 1. From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)
