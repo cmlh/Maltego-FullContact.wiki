@@ -1,13 +1,15 @@
 # Maltego integrated with @FullContact
 ## Supported API Endpoints
-### APIv2
-All @FullContact APIv2 endpoints are supported that integrate with [Maltego] entities and includes the following:
+### API v2
+All @FullContact API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
 1. [Person](https://www.fullcontact.com/developer/docs/person/)
 1. [Company](https://www.fullcontact.com/developer/docs/company/)
 1. [E-mail Verification](https://www.fullcontact.com/developer/docs/email-verification)
 1. [Name](https://www.fullcontact.com/developer/docs/name/)
 1. [Location](https://www.fullcontact.com/developer/docs/location/)
 1. [Account Stats](https://www.fullcontact.com/developer/docs/account-stats/)
+
+Both the [Name](https://www.fullcontact.com/developer/docs/name/) and [Location](https://www.fullcontact.com/developer/docs/location/) API v2 are no longer listed on the [FullContact Developer API Documentation](https://www.fullcontact.com/developer/docs/) web page.
 
 All @FullContact APIv2 endpoints are subject to the [FullContact Services Agreement](https://www.fullcontact.com/services-agreement/)
 
