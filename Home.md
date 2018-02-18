@@ -87,3 +87,6 @@ The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact
 1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Name Normalizer` Maltego Transform.
 1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Name Deducer` Maltego Transform.
 1. Select "_Person_" `maltego.Person` Maltego Entities and execute the `Name Stats` Maltego Transform.
+
+## Uptime Status
+The uptime status web page has been published at https://stats.uptimerobot.com/RP8m3CJKL
