@@ -76,7 +76,7 @@ There are two Maltego Machines labelled `FullContact`.
 
 _"Normalized Location: [String]"_
 
-#### Maltego Transform Setting
+### Maltego Transform Setting
 A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Portal](https://portal.fullcontact.com/signup)
 
 ## Recommended Workflow
