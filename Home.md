@@ -15,6 +15,26 @@ All @FullContact APIv2 endpoints are subject to the [FullContact Services Agreem
 
 # Maltego
 ## Installation
+
+The **Maltego Transform Hub is the preferred installation method** for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, i.e. v4.1 "m4", "CE" (Community Edition), "Classic" and "XL".
+
+End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon" are **no longer supported** due to the rotation of the X.509 Certificate in these versions [of the Maltego clients].
+ 
+### Maltego Transform Hub
+The @FullContact Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
+
+![m4 Transform Hub](https://github.com/cmlh/Maltego-FullContact/raw/gh-pages/images/Transform_Hub.png)
+
+#### Maltego Transform Setting
+
+##### FullContact API Key
+A ["Free"](https://dashboard.fullcontact.com/add-key) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Dashboard](https://dashboard.fullcontact.com/add-key)
+
+The @FullContact API Key is then entered into respective field of the Maltego "_FullContact_" dialog box:
+
+![m4 API Key](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.PNG)
+
+
 ### Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-FullContact.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz)
 
@@ -75,9 +95,6 @@ There are two Maltego Machines labelled `FullContact`.
 #### "Location" Maltego Transform
 
 _"Normalized Location: [String]"_
-
-### Maltego Transform Setting
-A ["Free"](https://portal.fullcontact.com/signup) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Portal](https://portal.fullcontact.com/signup)
 
 ## Recommended Workflow
 The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact/wiki/Maltego-Integration#maltego-machines) follow these workflows.
