@@ -48,9 +48,9 @@ The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/w
 - `maltego.Male` for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
 - `maltego.Female`for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
 #### Custom Entities
-The "_Location Expanded_" `fullcontact.Location` entity is added to support the Continent, State, [State] Code and County not available in the `maltego.Location` entity which it is inherited from.
+~The "_Location Expanded_" `fullcontact.Location` entity is added to support the Continent, State, [State] Code and County not available in the `maltego.Location` entity which it is inherited from.~
 
-The "_Link Analysis_" `cmlh.linkAnalysis` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
+The "_Link Analysis_" `cmlh.Node` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
