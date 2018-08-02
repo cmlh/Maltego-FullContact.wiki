@@ -1,4 +1,8 @@
 # Maltego integrated with @FullContact
+## @FullContact Use Cases
+1. [Profile Enrichment](https://www.fullcontact.com/what-we-do/profile-enrichment/)
+1. [Identity Resolution](https://www.fullcontact.com/what-we-do/identity-resolution/)
+1. [Fraud Prevention](https://www.fullcontact.com/what-we-do/fraud-prevention/)
 ## Supported API Endpoints
 ### API v2
 All @FullContact API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
