@@ -32,11 +32,15 @@ The @FullContact Maltego integration can be installed with the Maltego Transform
 #### Maltego Transform Setting
 
 ##### FullContact API Key
-A ["Free"](https://dashboard.fullcontact.com/add-key) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained from the @FullContact [Developer Dashboard](https://dashboard.fullcontact.com/add-key)
+A ["Free"](https://dashboard.fullcontact.com/register) or ["Paid"](https://www.fullcontact.com/developer/pricing/) @FullContact API Key is obtained during sign up to the @FullContact [Developer Dashboard](https://dashboard.fullcontact.com/register)
+
+You can also generate a new @FullContact API Key by clicking "_Generate New API Key_" button after authenticating to the [@FullContact Dashboard](https://dashboard.fullcontact.com/add-key) as shown in the screenshot below:
+
+![@FullContact Dashboard "Your API Keys"](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Generate_FullContact_API_Key.PNG)
 
 The @FullContact API Key is then entered into respective field of the Maltego "_FullContact_" dialog box:
 
-![m4 API Key](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.PNG)
+![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.PNG)
 
 
 ### Maltego Configuration File
