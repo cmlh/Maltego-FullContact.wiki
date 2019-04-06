@@ -66,7 +66,7 @@ You do not need to import the [Maltego Configuration File](https://raw.githubuse
 ### Maltego Entities
 #### [CaseFile Entities](https://paterva.com/web7/about/hub.php#community)
 The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/web7/about/hub.php#community) are supported:
- - `maltego.company` for [Lookup by Company Name](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
+ - `maltego.Company` for [Lookup by Company Name](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
 - `maltego.Male` for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
 - `maltego.Female`for [Name Stats](https://www.fullcontact.com/developer/docs/name/#name-stats)
 #### Custom Entities
