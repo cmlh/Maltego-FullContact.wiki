@@ -74,7 +74,8 @@ The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/w
 
 The "_Link Analysis_" `cmlh.Node` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
 ### Maltego Transforms
-All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
+### API v2
+All API v2 endpoints yet to be deprecated by @FullContact that are applicable to Maltego Entities and include the following:
 
 1. ~From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)~
 
