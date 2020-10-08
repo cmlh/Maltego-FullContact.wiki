@@ -6,7 +6,7 @@
 ## Supported API Endpoints
 ### API v2
 All @FullContact API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
-1. [Person](https://www.fullcontact.com/developer/docs/person/)
+1. [Person](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 1. [Company](https://www.fullcontact.com/developer/docs/company/)
 1. [E-mail Verification](https://www.fullcontact.com/developer/docs/email-verification)
 1. [Name](https://www.fullcontact.com/developer/docs/name/)
@@ -79,10 +79,10 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)
 
 #### Person
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
-1. From "_Hash_" `maltego.Hash` To [`Person`](https://www.fullcontact.com/developer/docs/person/)
-1. From "_Telephone_" to [`Person`](https://www.fullcontact.com/developer/docs/person/#lookup-by-phone)
-1. From "_Twitter_" to ['Person'](https://www.fullcontact.com/developer/docs/person/#lookup-by-twitter)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
+1. From "_Hash_" `maltego.Hash` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
+1. From "_Telephone_" to [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
+1. From "_Twitter_" to ['Person'](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 
 #### Name
 1. From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)
@@ -92,19 +92,19 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)
 
 #### Company
-1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/#lookup-by-domain)
-1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://www.fullcontact.com/developer/docs/company/#lookup-by-company-name)
+1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
+1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
 
 #### Location
 1. From "_Phrase_" `maltego.Phrase` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)
 1. From "_Location_" `maltego.Location` To [`Location Enrichment`](https://www.fullcontact.com/developer/docs/location/#location-enrichment)
 
 #### Account Statistics
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
-1. From "_Location_" `maltego.Location` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/) 
-1. From "_Domain_" `maltego.Domain` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
-1. From "_Person_" `maltego.Person` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
-1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://www.fullcontact.com/developer/docs/account-stats/)
+1. From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
+1. From "_Location_" `maltego.Location` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api) 
+1. From "_Domain_" `maltego.Domain` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
+1. From "_Person_" `maltego.Person` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
+1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
 
 #### Disclaimer
 `Subject to https://www.fullcontact.com/services-agreement/    Contact: christian.heinrich@cmlh.id.au`
