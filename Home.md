@@ -76,7 +76,7 @@ The "_Link Analysis_" `cmlh.Node` entity is added to support the `Deliverable`, 
 ### Maltego Transforms
 All @FullContact APIv2 endpoints are supported that are applicable to Maltego Entities and include the following:
 
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)
+1. ~From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)~
 
 #### Person
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
@@ -85,19 +85,19 @@ All @FullContact APIv2 endpoints are supported that are applicable to Maltego En
 1. From "_Twitter_" to ['Person'](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 
 #### Name
-1. From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)
-1. From "_Alias_" `maltego.Alias` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)
-1. From "_Person_" `maltego.Person` To [`Name Parser`](https://www.fullcontact.com/developer/docs/name/#name-parser)
-1. From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)
+1. ~From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)~
+1. ~From "_Alias_" `maltego.Alias` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)~
+1. ~From "_E-mail Address_" `maltego.EmailAddress` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)~
+1. ~From "_Person_" `maltego.Person` To [`Name Parser`](https://www.fullcontact.com/developer/docs/name/#name-parser)~
+1. ~From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)~
 
 #### Company
 1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
 1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
 
 #### Location
-1. From "_Phrase_" `maltego.Phrase` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)
-1. From "_Location_" `maltego.Location` To [`Location Enrichment`](https://www.fullcontact.com/developer/docs/location/#location-enrichment)
+1. ~From "_Phrase_" `maltego.Phrase` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)~
+1. ~From "_Location_" `maltego.Location` To [`Location Enrichment`](https://www.fullcontact.com/developer/docs/location/#location-enrichment)~
 
 #### Account Statistics
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
