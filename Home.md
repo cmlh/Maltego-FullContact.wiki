@@ -83,7 +83,7 @@ All API v2 endpoints yet to be deprecated by @FullContact that are applicable to
 1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 1. From "_Hash_" `maltego.Hash` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 1. From "_Telephone_" to [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-1. From "_Twitter_" to ['Person'](https://dashboard.fullcontact.com/api-ref#person-api-v2)
+1. From "_Twitter_" to [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
 
 #### Name
 1. ~From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)~
