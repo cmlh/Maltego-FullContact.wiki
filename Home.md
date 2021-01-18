@@ -71,27 +71,16 @@ The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/w
 The "_Link Analysis_" `cmlh.Node` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
 ### Maltego Transforms
 
-#### Disclaimer
-`Subject to https://www.fullcontact.com/services-agreement/    Contact: christian.heinrich@cmlh.id.au`
-
-### Maltego Machines
-There are two Maltego Machines labelled `FullContact`.
+### Maltego Machine
+There is a single Maltego Machine labelled `FullContact`.
 
 ### Maltego User Interface (UI) Messages
 
-#### "Location" Maltego Transform
-
-_"Normalized Location: [String]"_
-
 ## Recommended Workflow
-The `FullContact` [Maltego Machines](https://github.com/cmlh/Maltego-FullContact/wiki/Maltego-Integration#maltego-machines) follow these workflows.
-### @FullContact Location API v2
-1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Location Normalizer` Maltego Transform.
-1. Select "_Location_" `maltego.Location` Maltego Entities and execute the `Location Enrichment` Maltego Transform.
-### @FullContact Name API v2
-1. Select "_Phrase_" `maltego.Phrase` Maltego Entities and execute the `Name Normalizer` Maltego Transform.
-1. Select "_Alias_" `maltego.Alias` Maltego Entities and execute the `Name Deducer` Maltego Transform.
-1. Select "_Person_" `maltego.Person` Maltego Entities and execute the `Name Stats` Maltego Transform.
+The `FullContact` [Maltego Machine](https://github.com/cmlh/Maltego-FullContact/wiki/Maltego-Integration#maltego-machines) follows this workflow:
+### @FullContact
+1. Select "_Email Address_" `maltego.EmailAddress` Maltego Entities and execute the `Enrich Person` Maltego Transform.
+1. Select "_Email Address_" `maltego.EmailAddress` Maltego Entities and execute the `Email Verification` Maltego Transform.
 
 ## Uptime Status
 The uptime status web page has been published at https://stats.uptimerobot.com/RP8m3CJKL
