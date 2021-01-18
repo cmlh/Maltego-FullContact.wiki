@@ -4,18 +4,14 @@
 1. [Identity Resolution](https://www.fullcontact.com/what-we-do/identity-resolution/)
 1. [Fraud Prevention](https://www.fullcontact.com/what-we-do/fraud-prevention/)
 ## Supported API Endpoints
-### API v2
-All @FullContact API v2 endpoints are supported that integrate with [Maltego] entities and includes the following:
-1. [Person](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-1. [Company](https://www.fullcontact.com/developer/docs/company/)
-1. [E-mail Verification](https://www.fullcontact.com/developer/docs/email-verification)
-1. ~[Name](https://www.fullcontact.com/developer/docs/name/)~
-1. ~[Location](https://www.fullcontact.com/developer/docs/location/)~
-1. [Account Stats](https://www.fullcontact.com/developer/docs/account-stats/)
 
-~Both the [Name](https://www.fullcontact.com/developer/docs/name/) and [Location](https://www.fullcontact.com/developer/docs/location/) API v2 endpoints are no longer listed on the [FullContact Developer API Documentation](https://www.fullcontact.com/developer/docs/) web page.~
+### Enrich
+All @FullContact API endpoints are supported that integrate with [Maltego] entities and includes the following:
+1. [Person](https://platform.fullcontact.com/docs/apis/enrich/authorization)
+1. [Company](https://platform.fullcontact.com/docs/apis/enrich/company-enrichment)
+## API v2
+1. [Email Verification](https://platform.fullcontact.com/docs/apis/verification/request-for-single-email)
 
-All @FullContact APIv2 endpoints are subject to the [FullContact Services Agreement](https://www.fullcontact.com/services-agreement/)
 
 # Maltego
 ## Installation
@@ -74,38 +70,6 @@ The following `CaseFile Entities` from the [Transform Hub](https://paterva.com/w
 
 The "_Link Analysis_" `cmlh.Node` entity is added to support the `Deliverable`, `Catchall`, `Disposable` et al flags of the [E-mail Verification API v2](https://www.fullcontact.com/developer/docs/email-verification/#email-verification-overview) .
 ### Maltego Transforms
-### API v2
-All API v2 endpoints yet to be deprecated by @FullContact that are applicable to Maltego Entities and include the following:
-
-1. ~From "_E-mail Address_" `maltego.EmailAddress` To [`E-mail Verification`](https://www.fullcontact.com/developer/docs/email-verification)~
-
-#### Person
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-1. From "_Hash_" `maltego.Hash` To [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-1. From "_Telephone_" to [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-1. From "_Twitter_" to [`Person`](https://dashboard.fullcontact.com/api-ref#person-api-v2)
-
-#### Name
-1. ~From "_Phrase_" `maltego.Phrase` To [`Name Normalizer`](https://www.fullcontact.com/developer/docs/name/#name-normalization)~
-1. ~From "_Alias_" `maltego.Alias` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)~
-1. ~From "_E-mail Address_" `maltego.EmailAddress` To [`Name Deducer`](https://www.fullcontact.com/developer/docs/name/#name-deducer)~
-1. ~From "_Person_" `maltego.Person` To [`Name Parser`](https://www.fullcontact.com/developer/docs/name/#name-parser)~
-1. ~From "_Person_" `maltego.Person` To [`Name Stats`](https://www.fullcontact.com/developer/docs/name/#name-stats)~
-
-#### Company
-1. From "_Domain_" `maltego.Domain` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
-1. From "_Company_" `maltego.Company` To [`Company Lookup`](https://dashboard.fullcontact.com/api-ref#company-api-v2)
-
-#### Location
-1. ~From "_Phrase_" `maltego.Phrase` To [`Location Normalizer`](https://www.fullcontact.com/developer/docs/location/#location-normalization)~
-1. ~From "_Location_" `maltego.Location` To [`Location Enrichment`](https://www.fullcontact.com/developer/docs/location/#location-enrichment)~
-
-#### Account Statistics
-1. From "_E-mail Address_" `maltego.EmailAddress` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
-1. From "_Location_" `maltego.Location` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api) 
-1. From "_Domain_" `maltego.Domain` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
-1. From "_Person_" `maltego.Person` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
-1. From "_Phrase_" `maltego.Phrase` To [`Account Stats`](https://dashboard.fullcontact.com/api-ref#stats-api)
 
 #### Disclaimer
 `Subject to https://www.fullcontact.com/services-agreement/    Contact: christian.heinrich@cmlh.id.au`
