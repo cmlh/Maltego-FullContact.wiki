@@ -23,7 +23,7 @@ End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://mal
 ### Maltego Transform Hub
 The @FullContact Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
 
-![m4 Transform Hub](https://github.com/cmlh/Maltego-FullContact/raw/gh-pages/images/Transform_Hub.png)
+![Transform Hub](https://github.com/cmlh/Maltego-FullContact/raw/gh-pages/images/Transform_Hub-Install_Selected.png)
 
 #### Maltego Transform Setting
 
@@ -34,12 +34,12 @@ A ["Free"](https://dashboard.fullcontact.com/register) or ["Paid"](https://www.f
 
 The @FullContact API Key is then entered into respective field of the Maltego "_FullContact_" dialog box:
 
-![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.png)
+![Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.png)
 
 ###### Replace FullContact API Key
 1. You can also generate a new @FullContact API Key by clicking "_Generate New API Key_" button after authenticating to the [@FullContact Dashboard](https://dashboard.fullcontact.com/add-key) as shown in the screenshot below:
 
-![@FullContact Dashboard "Your API Keys"](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Generate_FullContact_API_Key.png)
+![@FullContact Dashboard "Your API Keys"](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/FullContact-Generate_New_API_Key.png)
 
 1. Click _Details_ on _Home_->_Transform Hub_->_FullContact_
 
