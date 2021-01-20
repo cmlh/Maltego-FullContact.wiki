@@ -34,12 +34,12 @@ A ["Free"](https://dashboard.fullcontact.com/register) or ["Paid"](https://www.f
 
 The @FullContact API Key is then entered into respective field of the Maltego "_FullContact_" dialog box:
 
-![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.PNG)
+![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Transform_Setting-API_Key.png)
 
 ###### Replace FullContact API Key
 1. You can also generate a new @FullContact API Key by clicking "_Generate New API Key_" button after authenticating to the [@FullContact Dashboard](https://dashboard.fullcontact.com/add-key) as shown in the screenshot below:
 
-![@FullContact Dashboard "Your API Keys"](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Generate_FullContact_API_Key.PNG)
+![@FullContact Dashboard "Your API Keys"](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/gh-pages/images/Generate_FullContact_API_Key.png)
 
 1. Click _Details_ on _Home_->_Transform Hub_->_FullContact_
 
@@ -47,11 +47,11 @@ The @FullContact API Key is then entered into respective field of the Maltego "_
 
 1. Click _Settings_
 
-![Transform Seed Details](https://github.com/cmlh/Maltego-FullContact/raw/gh-pages/images/Transform_Seed_Details-Settings.PNG)
+![Transform Seed Details](https://github.com/cmlh/Maltego-FullContact/raw/gh-pages/images/Transform_Seed_Details-Settings.png)
 
 1. Enter the replacement @FullContact API Key into the _Transform Seed Settings_
 
-![Transform Seed Settings](https://github.com/cmlh/Maltego-FullContact/blob/gh-pages/images/Transform_Seed_Settings.PNG)
+![Transform Seed Settings](https://github.com/cmlh/Maltego-FullContact/blob/gh-pages/images/Transform_Seed_Settings.png)
 
 ### Maltego Configuration File
 The Maltego Configuration File is available on GitHub as [`Maltego-Configuration-FullContact.mtz`](https://raw.githubusercontent.com/cmlh/Maltego-FullContact/master/Maltego-Configuration-FullContact.mtz)
