@@ -9,7 +9,7 @@
 All @FullContact API endpoints are supported that integrate with [Maltego] entities and includes the following:
 1. [Person](https://platform.fullcontact.com/docs/apis/enrich/authorization)
 1. [Company](https://platform.fullcontact.com/docs/apis/enrich/company-enrichment)
-## API v2
+### API v2
 1. [Email Verification](https://platform.fullcontact.com/docs/apis/verification/request-for-single-email)
 
 
